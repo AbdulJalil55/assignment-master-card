@@ -1,0 +1,187 @@
+:root{
+  --card-w: 340px;
+  --card-h: 210px;
+  --radius: 14px;
+  --font: "Segoe UI", Roboto, Arial, sans-serif;
+}
+
+body{
+  font-family: var(--font);
+  display:flex;
+  align-items:flex-start;
+  justify-content:center;
+  padding:30px;
+  background:#f3f6fb;
+  color:#0b2540;
+}
+
+.page h2{
+  width:100%;
+  text-align:center;
+  margin-bottom:12px;
+}
+
+.card-wrapper{
+  display:flex;
+  gap:20px;
+  flex-wrap:wrap;
+  justify-content:center;
+ 
+}
+
+/* Base card */
+.card{
+  width:var(--card-w);
+  height:var(--card-h);
+  border-radius:var(--radius);
+  box-shadow: 0 6px 18px rgba(15,30,50,0.15);
+  padding:18px;
+  box-sizing:border-box;
+  position:relative;
+  color:white;
+  overflow:hidden;
+}
+
+/* FRONT */
+.card-front{
+  background: linear-gradient(135deg,#0f3a6a,#0a2444 60%);
+}
+
+/* logos */
+.logo{
+  width: 95px;
+  position:absolute;
+  top:1px;
+  left:2px;
+  
+  
+}
+
+.contactless{
+  position:absolute;
+  right:18px;
+  top:14px;
+  font-size:22px;
+  opacity:0.95;
+}
+
+/* chip */
+.chip{
+  width:56px;
+  position:absolute;
+  left:18px;
+  top:58px;
+  border-radius:6px;
+  background:#dcdcdc;
+}
+
+/* card number */
+.card-number{
+  position:absolute;
+  left:18px;
+  bottom:66px;
+  font-size:20px;
+  letter-spacing:2px;
+  display:flex;
+  gap:12px;
+  font-weight:600;
+}
+.card-number .g{display:inline-block; min-width:54px; text-align:center;}
+
+/* meta (valid from / thru) */
+.meta{
+  position:absolute;
+  left:18px;
+  bottom:42px;
+  display:flex;
+  gap:12px;
+  font-size:11px;
+  opacity:0.95;
+}
+.meta small{font-size:9px; opacity:0.9; display:block; color:#dfefff;}
+
+/* name */
+.name{
+  position:absolute;
+  left:18px;
+  bottom:18px;
+  font-size:16px;
+  font-weight:600;
+  color:#e8f4ff;
+}
+
+/* bottom row */
+.bottom-row{
+  position:absolute;
+  right:18px;
+  bottom:18px;
+  display:flex;
+  align-items:center;
+  gap:12px;
+}
+.mc{width:52px; height:auto;}
+
+/* BACK */
+.card-back{
+  background: linear-gradient(180deg,#06283a,#0b3b55 60%);
+  color:#fff;
+  padding-top:8px;
+}
+
+/* magnetic stripe */
+.magnetic{
+  height:40px;
+  background:#0a0a0a;
+  margin:8px 0 14px 0;
+  border-radius:4px;
+}
+
+/* signature & cvv row */
+.sign-row{
+  display:flex;
+  gap:12px;
+  align-items:flex-start;
+  padding:8px;
+}
+.sign-box{
+  background:#fff;
+  color:#111;
+  flex:1;
+  padding:8px;
+  border-radius:4px;
+  height: 20px;
+}
+.signature{font-size:12px; opacity:0.85;}
+.cvv{float:right; font-size:12px; margin-top:6px;}
+.cvv-num{
+  background:#ddd;
+  padding:3px 6px;
+  border-radius:3px;
+  margin-left:6px;
+}
+
+/* small info */
+.info{
+  font-size:7px;
+  opacity:0.9;
+  padding:10px 6px;
+  line-height:1.2;
+}
+
+/* back logos */
+.back-logos{
+  position:absolute;
+  
+  bottom:10px;
+  left: 140px;
+}
+.back-logos img{width:110px;}
+
+/* responsiveness */
+@media (max-width:720px){
+  :root{--card-w:300px; --card-h:190px;}
+  .card-wrapper{gap:12px;}
+}
+.uperwork{
+  font-size: 8px;
+}
